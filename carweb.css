@@ -1,0 +1,109 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+.navbar {
+    background-color: rgb(110, 187, 110);
+    display: flex;
+    justify-content: space-between;
+    padding: 0 100px;
+}
+
+.logo>img {
+    width: 85px;
+}
+
+.navlinks>ul {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    height: 100px;
+}
+
+.navlinks>ul>li {
+
+    list-style: none;
+}
+
+.navlinks>ul>li>a {
+
+    text-decoration: none;
+    color: rgb(157, 169, 180);
+}
+
+
+.navlink>ul>li>a:hover {
+
+    background-color: rgb(139, 151, 161);
+    padding: 10px;
+    border-radius: 6px;
+    color: rgb(152, 173, 173);
+}
+
+/* Header Section */
+.header {
+    background-color: rgb(187, 187, 44);
+    display: flex;
+    gap: 20px;
+    padding: 40px 100px;
+}
+
+.image-2 {}
+
+.hd_pera1 {
+
+    color: rgb(200, 73, 204);
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.hd_pera2 {
+
+    margin: 10% 0;
+    text-align: justify;
+    line-height: 10px;
+    border-radius: 6px;
+}
+
+/* Cards Section */
+
+.cardsSection {
+    background-color: rgb(45, 202, 202);
+    padding: 40px 100px;
+}
+
+.cardsContnet {
+    /*border:2px solid green;*/
+    text-align: center;
+}
+
+.cardsparent {
+    /*border: 2px solid blue;*/
+    margin-top: 20px;
+    display: flex;
+    gap: 20px;
+
+}
+
+.cards {
+    flex-grow: 1;
+    border: 1px solid rgb(199, 50, 50);
+    padding: 12px;
+    box-shadow: 2px 2px 12px 2px rgb(199, 29, 29);
+}
+
+.cards>img {
+    width: 100%;
+}
+
+/* Cards Section End */
+
+/*Conatct Section*/
+.contactDetail {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.contactParament{}
